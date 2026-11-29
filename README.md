@@ -7,7 +7,7 @@ transaction, cost-sensitive threshold policy simulation, calibration and baselin
 diagnostics, FastAPI scoring API, Prometheus/Grafana monitoring, PSI drift detection,
 Streamlit analyst dashboard, Docker.
 
-Disclaimer: All data in this repository is synthetic. PricePulse is a demo project, not a production pricing system.
+> **Disclaimer:** All data in this repository is synthetic. PricePulse is a demo project, not a production pricing system.
 
 
 On top of the batch model the stack adds four advanced detection capabilities:
